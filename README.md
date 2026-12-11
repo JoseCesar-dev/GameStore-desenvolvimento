@@ -1,51 +1,65 @@
-# GameStore-desenvolvimento
 # 🎮 GameStore
 
-Uma loja virtual de jogos digitais desenvolvida com Python e Flask.
+Uma loja digital de jogos que reúne diferentes plataformas em um único catálogo.
 
-## 📌 Sobre o projeto
+## Sobre o projeto
 
-O GameStore é uma plataforma de comércio eletrônico de jogos digitais, criada com o objetivo de proporcionar aos usuários uma experiência simples e intuitiva na exploração e compra de jogos online.
+O GameStore é uma aplicação web desenvolvida com o objetivo de centralizar a descoberta e a compra de jogos digitais, oferecendo uma experiência simples e organizada para jogadores de diferentes plataformas.
 
-## 🎯 Objetivos
+O projeto será desenvolvido utilizando metodologia incremental, com planejamento em Sprints.
 
-- Disponibilizar um catálogo de jogos digitais.
-- Permitir a pesquisa e filtragem de jogos.
-- Oferecer um carrinho de compras.
-- Possibilitar a realização de pedidos.
-- Gerenciar usuários e produtos.
+## Objetivos
 
-## 🚀 Funcionalidades
+- Centralizar jogos de diferentes plataformas.
+- Facilitar a pesquisa e a descoberta de jogos.
+- Permitir a realização de compras digitais.
+- Disponibilizar uma biblioteca pessoal de jogos.
 
-- [ ] Cadastro de usuários
-- [ ] Login e logout
-- [ ] Catálogo de jogos
-- [ ] Pesquisa de jogos
-- [ ] Filtro por categoria
-- [ ] Detalhes dos produtos
-- [ ] Carrinho de compras
-- [ ] Finalização de pedidos
-- [ ] Histórico de compras
-- [ ] Painel administrativo
+## Plataformas
 
-## 🛠️ Tecnologias
+- PC
+- PlayStation
+- Xbox
+- Android
+- iOS
+
+## Funcionalidades planejadas
+
+- Cadastro e autenticação.
+- Catálogo de jogos.
+- Pesquisa e filtros.
+- Detalhes dos jogos.
+- Carrinho de compras.
+- Pedidos e pagamentos.
+- Gerenciamento de chaves digitais.
+- Biblioteca do usuário.
+- Administração.
+- Avaliações.
+
+## Tecnologias
 
 - Python
 - Flask
-- HTML5
-- CSS3
+- SQLite
+- SQLAlchemy
+- HTML
+- CSS
 - JavaScript
 - Jinja2
-- SQLite
+- pytest
 
-## 📁 Organização
+## Metodologia
 
-A estrutura do projeto será definida durante o desenvolvimento.
+O desenvolvimento seguirá uma abordagem incremental, organizada em quatro Sprints ao longo de dois meses.
 
-## 📚 Metodologia
+## Documentação
 
-O desenvolvimento será organizado utilizando práticas da metodologia ágil Scrum, com Product Backlog, histórias de usuário, sprints e controle de tarefas pelo GitHub Projects.
+A documentação do projeto está disponível na pasta [`docs/`](docs/).
 
-## 👨‍💻 Status
+## Status
 
-🚧 Em desenvolvimento.
+Em planejamento e organização da estrutura inicial.
+
+## Licença
+
+Este projeto está licenciado sob a licença MIT.
