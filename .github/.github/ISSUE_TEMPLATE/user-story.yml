@@ -1,0 +1,31 @@
+
+name: User Story
+description: Create a new user story for GameStore
+title: "[US] "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: User Story
+      description: Describe the story using As a... I want... So that...
+      placeholder: "As a [user], I want [feature], so that [benefit]."
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: List the conditions that must be met.
+      placeholder: "- [ ] Criterion 1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes
+      description: Add relevant details or references.
+    validations:
+      required: false
