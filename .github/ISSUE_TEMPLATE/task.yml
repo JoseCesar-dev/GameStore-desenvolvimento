@@ -1,0 +1,43 @@
+
+name: Task
+description: Create a development task for GameStore
+title: "[TASK] "
+labels: []
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Task Description
+      description: Describe what needs to be done.
+      placeholder: Explain the task...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Select the development area.
+      options:
+        - Front-end
+        - Back-end
+        - Testing
+        - Documentation
+    validations:
+      required: true
+
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Definition of Done
+      description: Describe when this task can be considered complete.
+      placeholder: "- [ ] Task completed"
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes
+    validations:
+      required: false
